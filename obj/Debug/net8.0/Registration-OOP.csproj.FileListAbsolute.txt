@@ -12,3 +12,4 @@ C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\refint\Registration-OOP.
 C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.pdb
 C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\ref\Registration-OOP.dll
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.sourcelink.json

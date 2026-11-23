@@ -117,7 +117,17 @@ namespace Registration_OOP
                 return false;
             }
 
-            if (email.Contains("@") && email.Contains("."))
+            if (email.Contains("@") && email.Contains(".com"))
+            {
+                return true;
+            }
+
+            return false;
+        }
+
+        public static bool ValidateId(int id)
+        {
+            if (id > 0)
             {
                 return true;
             }
