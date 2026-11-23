@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\Registration-OOP\bin\Debug\net8.0\Registration-OOP.exe
+C:\Users\ASUS\Desktop\Registration-OOP\bin\Debug\net8.0\Registration-OOP.deps.json
+C:\Users\ASUS\Desktop\Registration-OOP\bin\Debug\net8.0\Registration-OOP.runtimeconfig.json
+C:\Users\ASUS\Desktop\Registration-OOP\bin\Debug\net8.0\Registration-OOP.dll
+C:\Users\ASUS\Desktop\Registration-OOP\bin\Debug\net8.0\Registration-OOP.pdb
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.dll
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\refint\Registration-OOP.dll
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.pdb
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\Registration-OOP.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Registration-OOP\obj\Debug\net8.0\ref\Registration-OOP.dll
